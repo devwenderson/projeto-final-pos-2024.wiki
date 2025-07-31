@@ -1,2 +1,1 @@
-<p>Desenvolvido por IFRN</p>
-<p>Projeto de estudo</p>
+<p>Desenvolvido por IFRN - Projeto de estudo</p>
